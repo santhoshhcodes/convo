@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "854724215027",
+    "project_id": "convo-5aa5a",
+    "storage_bucket": "convo-5aa5a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:854724215027:android:381d7e892d3ad7fffb7786",
+        "android_client_info": {
+          "package_name": "com.example.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCasOYJQDWkVVq41EDU7ClRV3xnp5EZM50"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
